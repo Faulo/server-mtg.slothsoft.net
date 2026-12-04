@@ -17,15 +17,18 @@
         }
     },
     "require": {
+        "ext-dom": "*",
+        "ext-imagick": "*",
         "ext-mysqli": "*",
-        "slothsoft/core": "^1.14.19",
-        "slothsoft/farah": "^1.27.1",
-        "slothsoft/mtg": "^1.0",
-        "ext-dom": "*"
+        "slothsoft/core": "^1.16.3",
+        "slothsoft/cron": "^2.0.1",
+        "slothsoft/farah": "^1.30.2",
+        "slothsoft/mtg": "^2.0.0"
     },
     "require-dev": {
-        "phpunit/phpunit": "~9.6.23",
-        "slothsoft/farah-testing": "^1.3.1"
+        "phpstan/phpstan": "^2.4.0",
+        "phpunit/phpunit": "~9.6.34",
+        "slothsoft/farah-testing": "^1.3.16"
     },
     "autoload-dev": {
         "classmap": [
@@ -35,9 +38,14 @@
             "Slothsoft\\Server\\MTG\\": "tests"
         }
     },
+    "homepage": "https://mtg.slothsoft.net",
     "scripts": {
         "farah-asset": "@php vendor/slothsoft/farah/scripts/farah-asset.php",
         "farah-page": "@php vendor/slothsoft/farah/scripts/farah-page.php"
     },
-    "homepage": "https://mtg.slothsoft.net"
+    "config": {
+        "platform": {
+            "php": "8.5"
+        }
+    }
 }

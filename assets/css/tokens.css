@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    background: #171717;
+    color: #f5f5f5;
+    font-family: system-ui, sans-serif;
+}
+
+main {
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+a {
+    color: #abd5ff;
+}
+
+.token-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: 1rem;
+    padding: 0;
+    list-style: none;
+}
+
+.token-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 5 / 7;
+    object-fit: contain;
+}

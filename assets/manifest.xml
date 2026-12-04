@@ -22,9 +22,9 @@
         </fragment>
 
         <fragment name="tokens">
-            <import ref="/api/default" />
-            <use-template ref="//mtg/xsl/_tokens" />
-            <use-document ref="//mtg/static/custom-sets" name="custom-sets" />
+            <link-stylesheet ref="/css/tokens" />
+            <use-template ref="/xsl/tokens" />
+            <use-document ref="/data/tokens" />
         </fragment>
 
         <!-- <fragment name="index"> <import ref="/api/default" /> <use-template ref="//mtg/xsl/_index" /> <use-document ref="/api/shoutbox" name="shoutbox" /> <use-document ref="//mtg/static/news" name="news" /> </fragment> <fragment name="player"> <import ref="/api/default" /> <use-template ref="//mtg/xsl/_player" 
@@ -59,13 +59,9 @@
             <link-script ref="/js/MTG.Deck" />
         </fragment>
 
-        <fragment name="search">
-            <import ref="//mtg/api/default" />
-            <use-template ref="//mtg/xsl/_search" />
-            <use-document ref="//mtg/static/oracle" />
-            <use-document ref="/api/oracle" />
-        </fragment>
-
-        <custom-asset name="oracle" executable-builder="Slothsoft\Server\MTG\OracleQueryExecutable" parameter-filter="Slothsoft\Server\MTG\OracleQueryParameterFilter" />
     </fragment>
+
+    <directory name="data">
+        <custom-asset name="tokens" executable-builder="Slothsoft\Server\MTG\TokenListExecutable" />
+    </directory>
 </assets>

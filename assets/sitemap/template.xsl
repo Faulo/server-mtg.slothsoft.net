@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xsl:stylesheet version="1.0" xmlns="http://schema.slothsoft.net/farah/sitemap" xmlns:sfs="http://schema.slothsoft.net/farah/sitemap" xmlns:sfd="http://schema.slothsoft.net/farah/dictionary" xmlns:sfm="http://schema.slothsoft.net/farah/module"
-    xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+<xsl:stylesheet version="1.0" xmlns="http://schema.slothsoft.net/farah/sitemap" xmlns:sfd="http://schema.slothsoft.net/farah/dictionary" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 
     <xsl:template match="/*">
         <domain name="mtg.slothsoft.net" vendor="slothsoft" module="mtg.slothsoft.net" ref="pages/search" status-active="" status-public="" sfd:languages="de-de en-us" version="1.1">
@@ -22,7 +21,7 @@
             <!-- <page name="Prices" ref="pages/prices" title="Prices" status-active="" /> -->
             <!-- </page> -->
             <!-- <page name="Prereleases" ref="pages/prerelease" title="Prereleases" status-active="" status-public="" /> -->
-            <!-- <page name="Tokens" ref="pages/tokens" title="Tokens" status-active="" status-public="" /> -->
+            <page name="Tokens" ref="pages/tokens" title="Tokens" status-active="" status-public="" />
             <!-- <page name="Events" ref="pages/events" title="Events" status-active="" status-public="" /> -->
             <!-- <page name="Booster" ref="pages/booster" title="Booster" status-active="" status-public="" /> -->
             <!-- <page name="Reviews" ref="pages/reviews" title="Reviews" status-active=""> -->
