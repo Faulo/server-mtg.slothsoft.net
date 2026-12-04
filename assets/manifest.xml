@@ -15,9 +15,16 @@
             <use-template ref="/xsl/default" />
             <use-document name="sites" ref="//farah/sites" />
         </fragment>
+
         <fragment name="search">
             <import ref="../../default" />
             <use-document name="content" ref="//mtg/html/search" />
+        </fragment>
+
+        <fragment name="tokens">
+            <import ref="/api/default" />
+            <use-template ref="//mtg/xsl/_tokens" />
+            <use-document ref="//mtg/static/custom-sets" name="custom-sets" />
         </fragment>
 
         <!-- <fragment name="index"> <import ref="/api/default" /> <use-template ref="//mtg/xsl/_index" /> <use-document ref="/api/shoutbox" name="shoutbox" /> <use-document ref="//mtg/static/news" name="news" /> </fragment> <fragment name="player"> <import ref="/api/default" /> <use-template ref="//mtg/xsl/_player" 
