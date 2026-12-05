@@ -1297,16 +1297,16 @@
         },
         {
             "name": "slothsoft/core",
-            "version": "1.16.3",
+            "version": "1.16.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Faulo/slothsoft-core.git",
-                "reference": "f4ea9a46551ebea15c4b0ca71d2a33dccd040ecf"
+                "reference": "1e5edb3bca77bbdea760339e02c1ba680ecde204"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Faulo/slothsoft-core/zipball/f4ea9a46551ebea15c4b0ca71d2a33dccd040ecf",
-                "reference": "f4ea9a46551ebea15c4b0ca71d2a33dccd040ecf",
+                "url": "https://api.github.com/repos/Faulo/slothsoft-core/zipball/1e5edb3bca77bbdea760339e02c1ba680ecde204",
+                "reference": "1e5edb3bca77bbdea760339e02c1ba680ecde204",
                 "shasum": ""
             },
             "require": {
@@ -1374,10 +1374,10 @@
             ],
             "support": {
                 "issues": "https://github.com/Faulo/slothsoft-core/issues",
-                "source": "https://github.com/Faulo/slothsoft-core/tree/1.16.3"
+                "source": "https://github.com/Faulo/slothsoft-core/tree/1.16.4"
             },
-            "time": "2026-11-22T12:23:57+00:00",
-            "published-time": "2026-11-22T13:01:23+00:00"
+            "time": "2026-12-05T01:42:55+00:00",
+            "published-time": "2026-12-05T01:55:23+00:00"
         },
         {
             "name": "slothsoft/cron",
